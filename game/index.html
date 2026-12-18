@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidal Trump — the trump suit flips every trick</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <section id="screen-title">
+    <div class="title-suits"><span class="ts wave">≈</span><span class="ts ember">▲</span><span class="ts leaf">●</span><span class="ts star">★</span></div>
+    <h1>TIDAL<br>TRUMP</h1>
+    <p class="tagline">🌊 The trump suit <b>FLIPS EVERY TRICK</b> — and the Captain's hand is <b>face up</b>.</p>
+    <div class="rules-grid">
+      <div class="rule"><b>36 cards</b><span>4 suits × ranks 1–9<br>≈ Wave · ▲ Ember · ● Leaf · ★ Star</span></div>
+      <div class="rule"><b>Trump +4, then it flips</b><span>Hold a suit for its tide,<br>dump it before the flip</span></div>
+      <div class="rule"><b>👁 Open-hand duel</b><span>Read the Captain's cards<br>and counter their lead</span></div>
+      <div class="rule"><b>1 eats 9</b><span>Minnow devours Anchor<br>Anchor wins ties · Chain +2</span></div>
+      <div class="rule"><b>3 Captains</b><span>Brine → Cinder → Moonfall<br>each reads you better</span></div>
+      <div class="rule"><b>♥ 24 life</b><span>Win tricks, deal damage<br>Compass (5) heals you</span></div>
+    </div>
+    <button id="btn-start" class="big-btn">⚔ SET SAIL — fight Captain Brine</button>
+    <p class="controls">Mouse: click a card · Keyboard: 1–7 to play, Enter to start · <button id="btn-sound" class="mini-btn">🔊 Sound on</button></p>
+  </section>
+
+  <section id="screen-play" hidden>
+    <header id="topbar">
+      <div class="brand">≈▲●★ TIDAL TRUMP</div>
+      <div id="captain-box"><div id="captain-name"></div><div id="captain-mood"></div></div>
+      <div id="hud"></div>
+    </header>
+    <div id="tide"></div>
+    <div id="opponent-hand"></div>
+    <div id="table-zone"></div>
+    <div id="player-hand"></div>
+  </section>
+
+  <section id="screen-end" hidden>
+    <div class="title-suits"><span class="ts wave">≈</span><span class="ts ember">▲</span><span class="ts leaf">●</span><span class="ts star">★</span></div>
+    <h1 id="end-title">🏆 CHAMPION</h1>
+    <p id="end-text" class="tagline"></p>
+    <p id="end-stats" class="end-stats"></p>
+    <button id="btn-again" class="big-btn">↻ SAIL AGAIN — new tide, new hands</button>
+    <p class="controls">Enter also restarts · every run shuffles 36 cards against 3 Captains</p>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
